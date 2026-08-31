@@ -1,3 +1,5 @@
+
+
 # AI驱动的软件著作权申请材料自动生成系统
 
 ## 系统简介
@@ -342,8 +344,8 @@ python3 scripts/validators/check_project.py              # 完整检查
 python3 scripts/validators/check_project.py --quick      # 快速检查
 
 # Shell版本检查（轻量级）
-./check_project.sh                    # 完整检查
-./check_project.sh --quick            # 快速检查
+./scripts/validators/check_project.sh              # 完整检查
+./scripts/validators/check_project.sh --quick       # 快速检查
 ```
 
 ### 自动化测试
